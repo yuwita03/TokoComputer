@@ -1,0 +1,94 @@
+  [
+    {
+      "id": 1,
+      "name": "MacBook Air M2",
+      "price": 18000000,
+      "category": "Laptop",
+      "stock": 10,
+      "discount": { "value": 10, "type": "percent" },
+      "image": "/images/macbook.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Asus ROG Strix",
+      "price": 22000000,
+      "category": "Laptop",
+      "stock": 5,
+      "image": "/images/rog.jpg"
+    },
+    {
+      "id": 3,
+      "name": "iPhone 14",
+      "price": 15000000,
+      "category": "HP",
+      "stock": 8,
+      "discount": { "value": 1000000, "type": "fixed" },
+      "image": "/images/iphone.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Samsung Galaxy S23",
+      "price": 13000000,
+      "category": "HP",
+      "stock": 12,
+      "image": "/images/samsung.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Logitech G Pro Mouse",
+      "price": 1200000,
+      "category": "Peripheral",
+      "stock": 20,
+      "image": "/images/mouse.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Mechanical Keyboard RGB",
+      "price": 900000,
+      "category": "Peripheral",
+      "stock": 15,
+      "discount": { "value": 15, "type": "percent" },
+      "image": "/images/keyboard.jpg"
+    },
+    {
+      "id": 7,
+      "name": "LG Ultrawide Monitor",
+      "price": 4500000,
+      "category": "Peripheral",
+      "stock": 7,
+      "image": "/images/monitor.jpg"
+    },
+    {
+      "id": 8,
+      "name": "iPad Air",
+      "price": 9000000,
+      "category": "Tablet",
+      "stock": 6,
+      "image": "/images/ipad.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Xiaomi Pad 6",
+      "price": 5000000,
+      "category": "Tablet",
+      "stock": 9,
+      "image": "/images/xiaomi-pad.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Sony WH-1000XM5",
+      "price": 5500000,
+      "category": "Audio",
+      "stock": 11,
+      "discount": { "value": 500000, "type": "fixed" },
+      "image": "/images/sony.jpg"
+    },
+    {
+      "id": 11,
+      "name": "JBL Charge 5",
+      "price": 2500000,
+      "category": "Audio",
+      "stock": 14,
+      "image": "/images/jbl.jpg"
+    }
+  ]

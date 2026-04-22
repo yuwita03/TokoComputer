@@ -1,0 +1,32 @@
+ [ 
+  {
+    "id": 1,
+    "title": "Slide 1",
+    "description": "Ini deskripsi slide 1",
+    "image": "https://placehold.co/30x40"
+  },
+  {
+    "id": 2,
+    "title": "Slide 2",
+    "description": "Ini deskripsi slide 2",
+    "image": "https://via.placeholder.com/800x400"
+  },
+  {
+    "id": 3,
+    "title": "Slide 2",
+    "description": "Ini deskripsi slide 2",
+    "image": "https://via.placeholder.com/800x400"
+  },
+  {
+    "id": 4,
+    "title": "Slide 2",
+    "description": "Ini deskripsi slide 2",
+    "image": "https://via.placeholder.com/800x400"
+  },
+  {
+    "id": 5,
+    "title": "Slide 3",
+    "description": "Ini deskripsi slide 3",
+    "image": "https://via.placeholder.com/800x400"
+  }
+ ]
