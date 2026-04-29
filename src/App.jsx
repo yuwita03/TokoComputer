@@ -1,8 +1,8 @@
 import './style.css'
 import { Routes, Route } from 'react-router-dom'
-import Home from './components/Home'
-import { CartProvider } from './components/context/CartContext'
-import Purchase from './components/Purchase'
+import Home from './components/pages/Home'
+import { CartProvider } from './components/features/cart/CartContext'
+import Purchase from './components/pages/Purchase'
 
 function App() {
   return (

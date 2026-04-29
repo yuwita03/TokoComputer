@@ -1,4 +1,4 @@
-import { useCart } from "../context/CartContext";
+import { useCart } from "./CartContext";
 
 export default function CartSidebar() {
   const {

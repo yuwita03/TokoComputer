@@ -1,6 +1,6 @@
 import React from "react";
 import Label from "../utils/Label";
-import { useCart } from "../context/CartContext";
+import { useCart } from "../features/cart/CartContext";
 
 export default function Navba() {
   const { cart, setIsOpen } = useCart();

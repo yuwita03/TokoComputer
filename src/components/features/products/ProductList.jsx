@@ -1,14 +1,13 @@
 import React, { useState, useRef } from "react";
 import { Link } from "react-router-dom";
-import ProductItem from "../features/ProductCard";
-import SearchBar from "./SearchBar";
-import Products from '../../products.json'
-import ProductGallery from "../features/ProductGallery";
+import ProductItem from "./ProductCard";
+import SearchBar from "../../utils/SearchBar";
+import Products from '../../data/products.json'
+import ProductGallery from "./ProductGallery";
 
 export default function ProductList() {
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("All");
-  const scrollRef = useRef(null);
 
   // category unik
   const categories = ["All", ...new Set(Products.map(p => p.category))];
@@ -38,17 +37,17 @@ export default function ProductList() {
           <p className="font-semibold">Categories:</p>
 
           <div className="flex gap-2 flex-wrap">
-            {categories.map((cat) => (
+            {categories.map((cart) => (
               <button
-                key={cat}
-                onClick={() => setCategory(cat)}
+                key={cart}
+                onClick={() => setCategory(cart)}
                 className={`px-3 py-1 rounded-md border ${
-                  category === cat
+                  category === cart
                     ? "bg-black text-white"
                     : "bg-white"
                 }`}
               >
-                {cat}
+                {cart}
               </button>
             ))}
           </div>

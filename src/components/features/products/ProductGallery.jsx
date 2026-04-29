@@ -1,7 +1,7 @@
 import React, { useRef } from "react";
 import { Link } from "react-router-dom";
-import ProductCard from "../features/ProductCard";
-import Products from "../../products.json"
+import ProductCard from "../products/ProductCard";
+import Products from "../../data/products.json";
 
 export default function ProductGallery({ products, onAddToCart }) {
   const scrollRef = useRef(null);

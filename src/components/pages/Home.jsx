@@ -1,10 +1,10 @@
-import Navbar from './layouts/Navbar'
-import Hero from './layouts/Hero'
-import Carousel from './utils/Carousel'
-import Desc from './utils/Desc'
-import ProductList from './utils/ProductList'
-import Footer from './layouts/Footer'
-import CartSidebar from '../components/features/CartSidebar'
+import Navbar from '../layouts/Navbar'
+import Hero from '../layouts/Hero'
+import Carousel from '../utils/Carousel'
+import Desc from '../utils/Desc'
+import ProductList from '../features/products/ProductList'
+import Footer from '../layouts/Footer'
+import CartSidebar from '../features/cart/CartSidebar'
 
 export default function Home() {
   return (

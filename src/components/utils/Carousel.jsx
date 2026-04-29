@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import slides from '../../carousel-img.json'
+import slides from '../data/carousel-img.json'
 
 export default function Carousel({ className = "" }) {
   const [current, setCurrent] = useState(0);
