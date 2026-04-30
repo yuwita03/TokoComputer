@@ -1,9 +1,10 @@
 import React, { useRef } from "react";
 import { Link } from "react-router-dom";
 import ProductCard from "../products/ProductCard";
+import ProductList from "../products/ProductList"
 import Products from "../../data/products.json";
 
-export default function ProductGallery({ products, onAddToCart }) {
+export default function ProductGallery({products,  onAddToCart }) {
   const scrollRef = useRef(null);
 
   const scrollLeft = () => {
@@ -42,7 +43,7 @@ export default function ProductGallery({ products, onAddToCart }) {
         ))}
 
         <div className="min-w-[250px] h-[320px] flex-shrink-0 snap-start">
-          <Link to="/purchase" className="h-full flex items-center justify-center border rounded-xl">
+          <Link to="/catalog" className="h-full flex items-center justify-center border rounded-xl">
             See More →
           </Link>
         </div>

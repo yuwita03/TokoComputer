@@ -1,8 +1,9 @@
 import React from "react";
 import Label from "../utils/Label";
 import { useCart } from "../features/cart/CartContext";
+import { Link, Route } from "react-router-dom";
 
-export default function Navba() {
+export default function Navbar() {
   const { cart, setIsOpen } = useCart();
 
   return (
@@ -13,15 +14,15 @@ export default function Navba() {
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
           
           {/* Logo */}
-          <div className="text-xl font-bold">
+          <Link to="/" className="text-xl font-bold">
             MyStore
-          </div>
+          </Link>
 
           {/* Menu */}
           <ul className="hidden md:flex gap-8 text-sm font-medium">
-            <li className="cursor-pointer hover:text-gray-500">Menu</li>
-            <li className="cursor-pointer hover:text-gray-500">About Us</li>
-            <li className="cursor-pointer hover:text-gray-500">Contact</li>
+            <li className="cursor-pointer hover:text-gray-500"><Link to="/catalog">Catalog</Link></li>
+            <li className="cursor-pointer hover:text-gray-500"><Link to="/about">About Us</Link></li>
+            <li className="cursor-pointer hover:text-gray-500"><Link to="/contact">Contact</Link></li>
           </ul>
 
           {/* Right */}
